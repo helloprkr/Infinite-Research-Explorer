@@ -1,0 +1,6 @@
+{
+  "name": "Research Explorer",
+  "description": "Upload a research paper PDF or use an arXiv URL to explore concepts. Every word links to an AI-powered definition and related papers, with an exportable history for your notes.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
